@@ -1,5 +1,8 @@
 # LangChain + DeepSeek FastAPI 项目
 
+这是我个人学习langchain时练手产出的文件库，学习所依赖教程起初来自于https://github.com/LINJIANG12/video2book-courses 中的harness课程，后来我发现这个教程使用的langchain版本过老，且openai的api国内使用较麻烦，于是让ai修订为依托最新版langchain1.5.2和deepseek_api进行，demo1_5中绝大部分内容手敲，少量使用copilot等直接修改。
+
+
 这是一个由 `code1` 学习 demo 整理而成的完整示例项目。它复用项目已有的
 Python 虚拟环境，提供翻译、带会话记忆的 Agent 问答、本地 RAG 检索和 SSE
 流式输出。
