@@ -1,0 +1,21 @@
+# LangChain / Agent
+langchain==1.5.2
+langchain-core==1.8.5
+langchain-deepseek==1.2.1
+langchain-openai==1.8.5
+langgraph==1.2.24
+
+# RAG / Web
+langchain-chroma==1.2.0
+langchain-text-splitters==1.2.0
+beautifulsoup4==4.15.0
+httpx==0.28.1
+numpy==2.5.5
+requests==2.34.2
+
+# Web API / Configuration
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+python-dotenv==1.2.4

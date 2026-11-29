@@ -1,0 +1,21 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+exclude = [
+    ".python",
+    ".venv",
+    ".vscode",
+    ".pytest_cache",
+    ".ruff_cache",
+    "work",
+    "tempCodeRunnerFile.py",
+    "*.bak",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
